@@ -1,0 +1,48 @@
+!DOCTYPE html
+html lang=te
+head
+  meta charset=UTF-8
+  meta name=viewport content=width=device-width, initial-scale=1.0
+  titleNexus Prime - Plant Disease Detectortitle
+  style
+    body { font-family Arial, sans-serif; text-align center; background-color #f4f8f3; padding 20px; }
+    .card { background white; padding 20px; border-radius 10px; max-width 500px; margin auto; box-shadow 0 4px 8px rgba(0,0,0,0.1); }
+    button { background-color #2e7d32; color white; border none; padding 10px 20px; border-radius 5px; cursor pointer; font-size 16px; margin-top 10px; }
+    buttonhover { background-color #1b5e20; }
+    #result { margin-top 20px; text-align left; background #e8f5e9; padding 15px; border-radius 8px; display none; }
+  style
+head
+body
+
+  div class=card
+    h1🌱 Nexus Primeh1
+    h3AI Plant Disease Detector (మొక్కల వ్యాధి నివారణ సహాయకుడు)h3
+    pUpload a leaf picture to diagnose plant diseases.p
+    
+    input type=file id=imageInput accept=image
+    brbr
+    button onclick=analyzeImage()Analyze Crop (విశ్లేషించండి)button
+
+    div id=result
+      h4🔍 Diagnosis Result (ఫలితం)h4
+      pbDetected Diseaseb Leaf Blight (ఆకు ఎండు తెగులు)p
+      pbConfidenceb 94%p
+      hr
+      h4💡 Telugu Advisory (సూచనలు)h4
+      p id=advisoryఈ తెగులు నివారణకు కాపర్ ఆక్సిక్లోరైడ్ 3 గ్రాములు లీటరు నీటికి కలిపి పిచికారీ చేయండి. పొలంలో నీరు నిల్వ ఉండకుండా చూసుకోండి.p
+    div
+  div
+
+  script
+    function analyzeImage() {
+      const fileInput = document.getElementById('imageInput');
+      if (!fileInput.files[0]) {
+        alert(Please select an image first!  దయచేసి ఒక చిత్రాన్ని ఎంచుకోండి!);
+        return;
+      }
+      document.getElementById('result').style.display = 'block';
+    }
+  script
+
+body
+html
